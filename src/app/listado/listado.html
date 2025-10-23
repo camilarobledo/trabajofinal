@@ -1,0 +1,15 @@
+<section>
+  <h3>Plantel</h3>
+
+  <div *ngFor="let j of jugadores" class="item">
+    <div class="left">
+      <span class="badge">#{{ j.camiseta }}</span>
+      <strong>{{ j.nombre }}</strong>
+    </div>
+    <div class="right">
+      <span>{{ j.posicion }}</span>
+      <span class="muted">ID: {{ j.id }}</span>
+    </div>
+  </div>
+</section>
+

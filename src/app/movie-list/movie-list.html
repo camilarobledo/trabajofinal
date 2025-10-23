@@ -1,0 +1,13 @@
+<section>
+  <h3>Lista de películas</h3>
+
+  <div *ngFor="let movie of movies">
+    <app-movie-item
+      [movie]="movie"
+      (movieSelected)="onMovieSelected($event)">
+    </app-movie-item>
+  </div>
+
+  <p *ngIf="selectedMovie">Seleccionaste: <strong>{{ selectedMovie }}</strong></p>
+</section>
+

@@ -1,0 +1,11 @@
+<section class="box">
+  <h3>{{ mensaje1 }}</h3>
+
+  <p *ngIf="!ocultarSegundo">{{ mensaje2 }}</p>
+
+  <button (click)="ocultarSegundo = !ocultarSegundo">
+    {{ ocultarSegundo ? 'Mostrar' : 'Ocultar' }} segundo mensaje
+  </button>
+</section>
+
+

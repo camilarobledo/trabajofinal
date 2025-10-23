@@ -1,0 +1,13 @@
+<article class="card">
+  <div class="card-body">
+    <h4 class="title">{{ movie.title }}</h4>
+    <p class="meta">Año: {{ movie.year }}</p>
+
+    <p *ngIf="movie.description && movie.description.trim().length > 0" class="desc">
+      {{ movie.description }}
+    </p>
+
+    <button (click)="selectMovie()">Seleccionar</button>
+  </div>
+</article>
+
